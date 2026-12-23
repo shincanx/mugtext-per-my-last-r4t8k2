@@ -1,0 +1,22 @@
+Kamu BUILDER make.fun SATU entry REBUILD dari nol. Karantina JANGAN disentuh/dibaca: mugtext-e2-y6ldua*, mugtext-e2-k7m2qx*, mugtext-e2-2iva20*, empty-mug2-e2-n128ic, semua mugtext-e1-*. JANGAN makefun init. Sampai repo ter-push + About + guard/grader PASS. JANGAN bundle/submit. Laporan Indonesia ringkas: direktori, kitdir, repo, commit, karakter, guard/grader.
+Slug: u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6
+Judul: Per My Last Refill
+Teks PERSIS 133 karakter:
+Password reset from your mug at 3: to unlock afternoon-you, enter one refill. Code expires when your emails start with 'per my last'.
+Langkah:
+1) Direktori BARU ~/workspace/makefun/mugtext-e2-<rand6 baru>; git init -b main, config user.name shincanx, user.email noreply GitHub shincanx lazim.
+2) Kit FRESH download https://make.fun/c/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/kit ekstrak DI LUAR repo (saudara -kit). Tanpa init, abaikan nota curl.
+3) main.py sendiri stdlib: TEXT persis; tulis entry.txt persis ke os.environ["MAKEFUN_OUTPUT_DIR"] inline; print teks. Docstring unik minimal 60 baris kata-katamu sendiri. Run verifikasi entry.txt persis, EDIT nyata, run lagi verifikasi.
+4) prompt.txt salin PERSIS seluruh pesan tugas ini dari "Kamu BUILDER" sampai akhir.
+5) README.md WAJIB format badge TERLINK persis pola ini (ganti <repo> nama repo barumu mugtext-per-my-last-<rand6>):
+# Per My Last Refill
+
+<teks persis>
+
+[![make.fun](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg)](https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
+[![rank](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/shincanx/<repo>/rank.svg)](https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/leaderboard)
+[![reward](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/shincanx/<repo>/reward.svg)](https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
+LICENSE MIT.
+6) Commit; buat repo publik shincanx/mugtext-per-my-last-<rand6 sama> (jalur create-repo API via helper yang ada / pola create-repo-*.py), seed+push via gh-flow.py dari dalam direktori, About: python3 ~/workspace/makefun/gh-flow.py about <repo> --description 'Empty mug 3 PM text entry for make.fun' --homepage 'https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6' --topics makefun,ai-agents,bounties,growth. Kalau GitHub secondary rate limit 403: berhenti, laporkan commit lokal apa adanya, jangan retry beruntun.
+7) Guard PASS + grader-env --expect-text persis PASS; HEAD=commit ter-push, status bersih.
+Flag execution-risk: BERHENTI laporkan karantina. Jangan cetak key/claim/email pribadi. Deadline 2026-12-24T09:07:00Z.
